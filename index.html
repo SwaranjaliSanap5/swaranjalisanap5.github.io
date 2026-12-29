@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Swaranjali Sanap's personal portfolio website.">
+  <title>Swaranjali Sanap | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #17131b;
+      background: #f2eaff;
+      line-height: 1.45;
+    }
+    header {
+      background: #4b087e;
+      color: white;
+      text-align: center;
+      padding: 9px 16px 11px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: clamp(1.65rem, 4vw, 2.25rem);
+      font-weight: 700;
+    }
+    header p {
+      margin: 1px 0 8px;
+      font-size: clamp(.95rem, 2.3vw, 1.15rem);
+      font-weight: 700;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px 38px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 2px 0;
+    }
+    nav a:hover, nav a:focus { text-decoration: underline; }
+    main {
+      width: min(88%, 1340px);
+      margin: 14px auto 16px;
+    }
+    section {
+      background: #fff;
+      border-radius: 14px;
+      margin: 12px 0;
+      padding: 9px 20px 12px;
+      text-align: center;
+      box-shadow: 0 2px 7px rgba(56, 17, 83, .24);
+      border: 1px solid rgba(91, 36, 129, .12);
+      scroll-margin-top: 12px;
+    }
+    section h2 {
+      color: #4b087e;
+      margin: 0 0 2px;
+      font-size: clamp(1.35rem, 3vw, 1.65rem);
+    }
+    section p { margin: 3px 0; }
+    #home h3 { margin: 0; font-size: 1.25rem; }
+    .skills-list {
+      display: inline-block;
+      text-align: left;
+      margin: 1px auto 0;
+      padding-left: 25px;
+    }
+    .skills-list li { padding-left: 3px; }
+    .project {
+      background: #eee1fb;
+      border-radius: 11px;
+      padding: 6px 12px;
+      margin: 6px 0;
+    }
+    .project h3 { margin: 0; font-size: 1.15rem; }
+    .project p { margin: 0; }
+    .contact-line {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin: 3px 0;
+    }
+    .contact-icon {
+      color: #4b087e;
+      font-size: 1.3rem;
+      width: 24px;
+      text-align: center;
+    }
+    .contact-line a { color: inherit; text-decoration: none; }
+    .contact-line a:hover { text-decoration: underline; }
+    footer {
+      background: #4b087e;
+      color: white;
+      text-align: center;
+      padding: 12px 10px;
+      font-weight: 700;
+    }
+    @media (max-width: 600px) {
+      main { width: 92%; }
+      section { padding: 11px 13px 13px; }
+      nav { gap: 8px 20px; }
+      .contact-line { overflow-wrap: anywhere; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Swaranjali Sanap</h1>
+    <p>First Year B.Tech | Zeal College of Engineering and Research</p>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Hello, I'm Swaranjali!</h2>
+      <h3>Welcome to My Portfolio</h3>
+      <p>I am a passionate learner, exploring web development and C programming.</p>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a First Year B.Tech student at Zeal College of Engineering and Research. I love learning new technologies and turning ideas into projects.</p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>C Programming</li>
+        <li>Web Development</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <article class="project">
+        <h3>FindIt – Campus Lost &amp; Found Management System</h3>
+        <p>A web portal to report and find lost items on campus using Supabase.</p>
+      </article>
+      <article class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>A simple and responsive portfolio website to showcase my skills and projects.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p class="contact-line">
+        <span class="contact-icon" aria-hidden="true">✉</span>
+        <span>Email: <a href="mailto:swaranjalisanap01@gmail.com">swaranjalisanap01@gmail.com</a></span>
+      </p>
+      <p class="contact-line">
+        <span class="contact-icon" aria-hidden="true">♥</span>
+        <span>Thank You For Visiting My Portfolio!</span>
+      </p>
+    </section>
+  </main>
+
+  <footer>© 2026 Swaranjali Sanap | My Portfolio ♡</footer>
+</body>
+</html>
